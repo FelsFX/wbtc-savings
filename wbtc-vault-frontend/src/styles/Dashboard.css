@@ -1,0 +1,110 @@
+/* Dashboard.css – alle Dashboard-spezifischen Styles */
+
+/* Stats row wird in App.css definiert, hier nur Ergänzungen */
+.dash-main {
+  position: relative;
+  z-index: 5;
+  padding: 32px;
+}
+
+.vaults-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.vaults-title {
+  font-size: 20px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.vaults-count {
+  font-size: 13px;
+  padding: 2px 10px;
+  border-radius: 20px;
+  background: var(--bg-3);
+  color: var(--text-2);
+  border: 1px solid var(--border);
+}
+
+.btn-create {
+  padding: 10px 20px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-2);
+  background: var(--bg-3);
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: 'Space Grotesk', sans-serif;
+}
+.btn-create:hover {
+  background: var(--c-orange);
+  border-color: var(--c-orange);
+  color: white;
+}
+.btn-create--large {
+  padding: 14px 28px;
+  font-size: 15px;
+}
+
+.vaults-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 16px;
+}
+
+/* Empty states */
+.empty-state,
+.empty-vaults {
+  text-align: center;
+  padding: 80px 20px;
+}
+.empty-icon,
+.empty-vault-icon {
+  font-size: 56px;
+  margin-bottom: 16px;
+}
+.empty-state h2,
+.empty-vaults h3 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.empty-state p,
+.empty-vaults p {
+  color: var(--text-2);
+  max-width: 400px;
+  margin: 0 auto 24px;
+  line-height: 1.6;
+}
+
+/* Loading */
+.loading-state {
+  text-align: center;
+  padding: 80px 20px;
+  color: var(--text-2);
+}
+.spinner {
+  width: 36px;
+  height: 36px;
+  margin: 0 auto 16px;
+  border: 2px solid var(--border);
+  border-top-color: var(--c-orange);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dash-main { padding: 16px; }
+  .vaults-grid { grid-template-columns: 1fr; }
+}

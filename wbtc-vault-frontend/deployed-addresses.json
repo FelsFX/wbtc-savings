@@ -1,0 +1,7 @@
+{
+  "network": "polygon-amoy",
+  "chainId": 80002,
+  "MockWBTC": "0xb8568fF44d2dAb0C089EEd5361ceA20661c27D4c",
+  "MockFeed": "0xd16EdE657Abc821Aa93d42528A213B61a318e07F",
+  "VaultFactory": "0x947a9c304cB115F97f3728F602B0591282da97Ff"
+}
