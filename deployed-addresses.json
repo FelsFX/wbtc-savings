@@ -1,0 +1,9 @@
+{
+  "network": "polygon-amoy",
+  "chainId": 80002,
+  "deployer": "0xF64FFbf2685dE94F60d88E754f694850681B4Eea",
+  "deployedAt": "2026-03-23T20:33:18.863Z",
+  "WBTC": "0xab3f88C6572b527b23DEc9028FCEF0E78e717780",
+  "PriceFeed": "0xa8155079A21D368c1cbEb227EC0CB5a743b50cB3",
+  "VaultFactory": "0x6b66b23BE97a24aD74A39322aED17D3C94d409ea"
+}

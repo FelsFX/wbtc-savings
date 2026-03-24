@@ -1,0 +1,40 @@
+{
+  "_format": "hh3-sol-build-info-1",
+  "id": "solc-0_8_28-3aacd2331ecb14179e2851cb809b1bfa0b4519e3",
+  "solcVersion": "0.8.28",
+  "solcLongVersion": "0.8.28+commit.7893614a",
+  "userSourceNameMap": {
+    "contracts/mocks/MockPriceFeed.sol": "project/contracts/mocks/MockPriceFeed.sol"
+  },
+  "input": {
+    "language": "Solidity",
+    "settings": {
+      "evmVersion": "cancun",
+      "optimizer": {
+        "enabled": true,
+        "runs": 1
+      },
+      "outputSelection": {
+        "*": {
+          "": [
+            "ast"
+          ],
+          "*": [
+            "abi",
+            "evm.bytecode",
+            "evm.deployedBytecode",
+            "evm.methodIdentifiers",
+            "metadata"
+          ]
+        }
+      },
+      "remappings": [],
+      "viaIR": true
+    },
+    "sources": {
+      "project/contracts/mocks/MockPriceFeed.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.24;\r\ncontract MockPriceFeed {\r\n    int256 private _price;\r\n    constructor(int256 price) { _price = price; }\r\n    function setPrice(int256 price) external { _price = price; }\r\n    function latestRoundData() external view returns (\r\n        uint80, int256, uint256, uint256, uint80\r\n    ) {\r\n        return (0, _price, block.timestamp, block.timestamp, 0);\r\n    }\r\n}"
+      }
+    }
+  }
+}
